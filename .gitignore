@@ -1,0 +1,10 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
+android/local.properties
+android/app/google-services.json
+*.iml
+.idea/
+.DS_Store
